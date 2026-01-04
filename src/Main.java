@@ -1,3 +1,4 @@
+
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -7,7 +8,10 @@ public class Main {
     public static void main(String[] args) {
 //        System.out.println(lexicalOrder(13));
 
-        System.out.println(Math.log(4) / Math.log(2));
+//        System.out.println(Math.log(4) / Math.log(2));
+
+
+
     }
 
     public static List<Integer> lexicalOrder(int n) {
