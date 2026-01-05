@@ -2,6 +2,8 @@ package lengthOfLastWord;
 
 public class Solution {
 
+    private String test;
+
     public int lengthOfLastWord(String s) {
         String trimStr = s.trim();
 
